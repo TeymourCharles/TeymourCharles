@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Teymour Charles S. Villanueva</h1>
 <h3 align="center">A passionate frontend developer with full-stack exposure from Philippines</h3>
 
-- 🔭 I’m currently working on **Asset Inventory Management System**
+- 🔭 I’m currently working on Chevrolet, Hyundai Trucks and Buses, Jac, and Association of Vehicles and Importers Websites and also currently working on CEVI Integrated Management System.
 
 - 📫 How to reach me **villanuevateymour27@gmail.com**
 
