@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Teymour Charles S. Villanueva</h1>
 <h3 align="center">A passionate Full-stack Developer from Philippines</h3>
 
-- 🔭 I’m currently working on Chevrolet, Hyundai Trucks and Buses, Jac, and Association of Vehicles and Importers Websites, HDMS and also currently working on CEVI Integrated Management System.
+- 🔭 I am currently working on several projects, including the Chevrolet, Hyundai Trucks and Buses, JAC, and Association of Vehicle and Importers websites, as well as the HDMS and CEVI Integrated Management System. I am also developing a Software-as-a-Service (SaaS) Gym Membership Management System.
 
 - 📫 How to reach me **villanuevateymour27@gmail.com**
 
